@@ -48,7 +48,7 @@ The production files are generated in `dist/`.
 
 Add the final deployed URL here before submission:
 
-`YOUR_DEPLOYED_URL`
+https://share-plate-csci-390.vercel.app
 
 ## Screenshots
 
