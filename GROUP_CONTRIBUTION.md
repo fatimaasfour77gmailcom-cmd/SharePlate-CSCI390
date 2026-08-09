@@ -10,4 +10,3 @@
 - Prepared the README and project documentation.
 - Prepared the final project report and submission materials.
 
-> If this is a group project, replace or expand this section so that it reflects each member's real contribution before submission.
